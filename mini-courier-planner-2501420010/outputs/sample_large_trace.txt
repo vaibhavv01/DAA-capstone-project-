@@ -1,0 +1,445 @@
+================================================================================
+  K.R. MANGALAM UNIVERSITY, GURUGRAM, HARYANA
+  Course   : Design & Analysis of Algorithms (ETCCDA302)
+  Project  : Capstone Assignment - Mini-Courier Planner
+  Student  : Vaibhav  |  Roll No: 2501420010
+  Programme: B.Tech CSE Data Science (Section A)
+  Faculty  : Dr. Shweta Agarwal
+================================================================================
+Dataset          : sample_large
+Hub Node         : HUB
+Vehicle Capacity : 120 kg
+Total Parcels    : 120
+
+--- PHASE 2A: PACKAGE PRIORITIZATION (MERGE SORT) ---
+ID      Destination      Prio DL(h) Wt(kg)  Value  Val/Wt  Description
+--------------------------------------------------------------------------------
+P0079   N024                1     2      1     97   97.00  Synthetic Parcel #79
+P0091   N012                1     4     14    128    9.14  Synthetic Parcel #91
+P0049   N028                1     4      6    116   19.33  Synthetic Parcel #49
+P0020   N026                1     4      5    101   20.20  Synthetic Parcel #20
+P0011   N022                1     6      6    109   18.17  Synthetic Parcel #11
+P0024   N006                1     6      6    105   17.50  Synthetic Parcel #24
+P0026   N018                1     6      2     88   44.00  Synthetic Parcel #26
+P0067   N015                1     7      7    112   16.00  Synthetic Parcel #67
+P0081   N012                1     7     10    108   10.80  Synthetic Parcel #81
+P0023   N015                1     8     15    128    8.53  Synthetic Parcel #23
+P0114   N035                1     8      8    109   13.62  Synthetic Parcel #114
+P0109   N029                1     8      4     93   23.25  Synthetic Parcel #109
+P0035   N005                1     9      3     98   32.67  Synthetic Parcel #35
+P0075   N002                1    11      3     95   31.67  Synthetic Parcel #75
+P0065   N003                1    13     13    127    9.77  Synthetic Parcel #65
+P0112   N009                1    13      7    114   16.29  Synthetic Parcel #112
+P0045   N019                1    14      6     98   16.33  Synthetic Parcel #45
+P0005   N005                1    15      8    105   13.12  Synthetic Parcel #5
+P0044   N012                1    17     12    113    9.42  Synthetic Parcel #44
+P0116   N020                1    18      3    100   33.33  Synthetic Parcel #116
+P0059   N013                1    19     12    127   10.58  Synthetic Parcel #59
+P0018   N014                1    20     12    136   11.33  Synthetic Parcel #18
+P0064   N025                1    21      4    110   27.50  Synthetic Parcel #64
+P0029   N018                1    22      4    103   25.75  Synthetic Parcel #29
+P0009   N036                1    23     13    130   10.00  Synthetic Parcel #9
+P0040   N002                1    23     14    124    8.86  Synthetic Parcel #40
+P0104   N020                1    23      5     98   19.60  Synthetic Parcel #104
+P0008   N030                1    24      8    119   14.88  Synthetic Parcel #8
+P0110   N035                2     1      1     85   85.00  Synthetic Parcel #110
+P0032   N025                2     1      4     72   18.00  Synthetic Parcel #32
+P0101   N003                2     2     13    118    9.08  Synthetic Parcel #101
+P0066   N034                2     2     12    100    8.33  Synthetic Parcel #66
+P0031   N012                2     5      3     78   26.00  Synthetic Parcel #31
+P0034   N008                2     7     15    120    8.00  Synthetic Parcel #34
+P0068   N008                2     7      9    109   12.11  Synthetic Parcel #68
+P0120   N020                2     7      5     94   18.80  Synthetic Parcel #120
+P0039   N030                2     8     13    115    8.85  Synthetic Parcel #39
+P0096   N023                2     8      9    108   12.00  Synthetic Parcel #96
+P0094   N015                2     8      8     94   11.75  Synthetic Parcel #94
+P0037   N020                2     8     11     93    8.45  Synthetic Parcel #37
+P0042   N017                2     8      1     75   75.00  Synthetic Parcel #42
+P0001   N011                2    10     11     95    8.64  Synthetic Parcel #1
+P0056   N003                2    10     12     95    7.92  Synthetic Parcel #56
+P0105   N007                2    12      7     89   12.71  Synthetic Parcel #105
+P0106   N034                2    13     11    111   10.09  Synthetic Parcel #106
+P0097   N021                2    13     15    110    7.33  Synthetic Parcel #97
+P0038   N007                2    13      7     96   13.71  Synthetic Parcel #38
+P0036   N029                2    14     12    101    8.42  Synthetic Parcel #36
+P0111   N034                2    15      8     98   12.25  Synthetic Parcel #111
+P0078   N010                2    15      6     95   15.83  Synthetic Parcel #78
+P0061   N015                2    16     10    112   11.20  Synthetic Parcel #61
+P0025   N009                2    16     14    111    7.93  Synthetic Parcel #25
+P0052   N025                2    16      7     91   13.00  Synthetic Parcel #52
+P0092   N033                2    17      5     96   19.20  Synthetic Parcel #92
+P0017   N012                2    18     10    109   10.90  Synthetic Parcel #17
+P0083   N019                2    18      7     85   12.14  Synthetic Parcel #83
+P0086   N018                2    20      6     85   14.17  Synthetic Parcel #86
+P0057   N006                2    21      7     81   11.57  Synthetic Parcel #57
+P0084   N004                2    22     15    127    8.47  Synthetic Parcel #84
+P0004   N013                2    22     14    114    8.14  Synthetic Parcel #4
+P0070   N012                2    24      4     78   19.50  Synthetic Parcel #70
+P0090   N001                3     2     15     97    6.47  Synthetic Parcel #90
+P0058   N029                3     4     13     94    7.23  Synthetic Parcel #58
+P0077   N011                3     4     11     86    7.82  Synthetic Parcel #77
+P0119   N010                3     5     12     98    8.17  Synthetic Parcel #119
+P0099   N032                3     5     10     90    9.00  Synthetic Parcel #99
+P0107   N037                3     6     14    103    7.36  Synthetic Parcel #107
+P0003   N013                3     6     11     89    8.09  Synthetic Parcel #3
+P0016   N034                3     6      8     67    8.38  Synthetic Parcel #16
+P0043   N014                3     8      2     69   34.50  Synthetic Parcel #43
+P0063   N003                3     9     15     89    5.93  Synthetic Parcel #63
+P0028   N029                3    12     11     99    9.00  Synthetic Parcel #28
+P0072   N032                3    14     13    104    8.00  Synthetic Parcel #72
+P0100   N030                3    15     11     80    7.27  Synthetic Parcel #100
+P0082   N009                3    15      9     75    8.33  Synthetic Parcel #82
+P0013   N005                3    16     15     90    6.00  Synthetic Parcel #13
+P0080   N036                3    16     13     89    6.85  Synthetic Parcel #80
+P0048   N016                3    16      7     79   11.29  Synthetic Parcel #48
+P0050   N009                3    17     14     88    6.29  Synthetic Parcel #50
+P0069   N031                3    18     12     86    7.17  Synthetic Parcel #69
+P0033   N037                3    18      9     73    8.11  Synthetic Parcel #33
+P0060   N036                3    19     11     74    6.73  Synthetic Parcel #60
+P0022   N037                3    20      9     87    9.67  Synthetic Parcel #22
+P0117   N028                3    21      5     76   15.20  Synthetic Parcel #117
+P0102   N033                3    22     11     96    8.73  Synthetic Parcel #102
+P0085   N007                3    22      6     61   10.17  Synthetic Parcel #85
+P0030   N003                3    23     15    110    7.33  Synthetic Parcel #30
+P0088   N012                3    23      3     66   22.00  Synthetic Parcel #88
+P0047   N032                4     1      5     44    8.80  Synthetic Parcel #47
+P0103   N037                4     2     14     75    5.36  Synthetic Parcel #103
+P0010   N030                4     2      9     64    7.11  Synthetic Parcel #10
+P0006   N015                4     3      7     44    6.29  Synthetic Parcel #6
+P0071   N032                4     3      3     36   12.00  Synthetic Parcel #71
+P0027   N029                4     4     11     79    7.18  Synthetic Parcel #27
+P0055   N018                4     4     15     73    4.87  Synthetic Parcel #55
+P0108   N034                4     5     12     59    4.92  Synthetic Parcel #108
+P0076   N027                4     5      1     51   51.00  Synthetic Parcel #76
+P0021   N025                4     6     11     73    6.64  Synthetic Parcel #21
+P0051   N001                4     6     11     66    6.00  Synthetic Parcel #51
+P0019   N033                4     8      9     65    7.22  Synthetic Parcel #19
+P0087   N026                4     9     13     63    4.85  Synthetic Parcel #87
+P0089   N013                4    10     12     79    6.58  Synthetic Parcel #89
+P0095   N015                4    10      2     41   20.50  Synthetic Parcel #95
+P0041   N029                4    11     12     61    5.08  Synthetic Parcel #41
+P0113   N027                4    11      6     51    8.50  Synthetic Parcel #113
+P0093   N029                4    12     10     57    5.70  Synthetic Parcel #93
+P0002   N021                4    13      5     56   11.20  Synthetic Parcel #2
+P0053   N017                4    14     11     81    7.36  Synthetic Parcel #53
+P0007   N020                4    16      8     50    6.25  Synthetic Parcel #7
+P0073   N021                4    17      9     59    6.56  Synthetic Parcel #73
+P0115   N036                4    17      3     34   11.33  Synthetic Parcel #115
+P0074   N018                4    18     14     68    4.86  Synthetic Parcel #74
+P0062   N038                4    19      8     68    8.50  Synthetic Parcel #62
+P0046   N020                4    19      6     46    7.67  Synthetic Parcel #46
+P0054   N026                4    19      2     36   18.00  Synthetic Parcel #54
+P0014   N012                4    22      5     48    9.60  Synthetic Parcel #14
+P0118   N029                4    22      4     37    9.25  Synthetic Parcel #118
+P0012   N009                4    23      4     52   13.00  Synthetic Parcel #12
+P0098   N038                4    24      4     55   13.75  Synthetic Parcel #98
+P0015   N036                4    24      3     41   13.67  Synthetic Parcel #15
+
+--- PHASE 2B: BOX FILLING (0/1 KNAPSACK DYNAMIC PROGRAMMING) ---
+Backtracking Trace:
+  * Include P0079 (dest=N024, w=1kg, val=97): dp[1][1]=97 > dp[0][1]=0 -> remaining capacity 0kg
+  * Exclude P0091 (dest=N012, w=14kg, val=128): dp[2][1]==dp[1][1]=97 (too heavy)
+  * Include P0049 (dest=N028, w=6kg, val=116): dp[3][7]=213 > dp[2][7]=97 -> remaining capacity 1kg
+  * Include P0020 (dest=N026, w=5kg, val=101): dp[4][12]=314 > dp[3][12]=213 -> remaining capacity 7kg
+  * Include P0011 (dest=N022, w=6kg, val=109): dp[5][18]=423 > dp[4][18]=314 -> remaining capacity 12kg
+  * Include P0024 (dest=N006, w=6kg, val=105): dp[6][24]=528 > dp[5][24]=423 -> remaining capacity 18kg
+  * Include P0026 (dest=N018, w=2kg, val=88): dp[7][26]=616 > dp[6][26]=528 -> remaining capacity 24kg
+  * Include P0067 (dest=N015, w=7kg, val=112): dp[8][33]=728 > dp[7][33]=616 -> remaining capacity 26kg
+  * Exclude P0081 (dest=N012, w=10kg, val=108): dp[9][33]==dp[8][33]=728 (lower/equal optimal value)
+  * Exclude P0023 (dest=N015, w=15kg, val=128): dp[10][33]==dp[9][33]=728 (lower/equal optimal value)
+  * Exclude P0114 (dest=N035, w=8kg, val=109): dp[11][33]==dp[10][33]=728 (lower/equal optimal value)
+  * Include P0109 (dest=N029, w=4kg, val=93): dp[12][37]=821 > dp[11][37]=736 -> remaining capacity 33kg
+  * Include P0035 (dest=N005, w=3kg, val=98): dp[13][40]=919 > dp[12][40]=829 -> remaining capacity 37kg
+  * Include P0075 (dest=N002, w=3kg, val=95): dp[14][43]=1014 > dp[13][43]=927 -> remaining capacity 40kg
+  * Exclude P0065 (dest=N003, w=13kg, val=127): dp[15][43]==dp[14][43]=1014 (lower/equal optimal value)
+  * Include P0112 (dest=N009, w=7kg, val=114): dp[16][50]=1128 > dp[15][50]=1036 -> remaining capacity 43kg
+  * Include P0045 (dest=N019, w=6kg, val=98): dp[17][56]=1226 > dp[16][56]=1149 -> remaining capacity 50kg
+  * Exclude P0005 (dest=N005, w=8kg, val=105): dp[18][56]==dp[17][56]=1226 (lower/equal optimal value)
+  * Exclude P0044 (dest=N012, w=12kg, val=113): dp[19][56]==dp[18][56]=1226 (lower/equal optimal value)
+  * Include P0116 (dest=N020, w=3kg, val=100): dp[20][59]=1326 > dp[19][59]=1237 -> remaining capacity 56kg
+  * Exclude P0059 (dest=N013, w=12kg, val=127): dp[21][59]==dp[20][59]=1326 (lower/equal optimal value)
+  * Exclude P0018 (dest=N014, w=12kg, val=136): dp[22][59]==dp[21][59]=1326 (lower/equal optimal value)
+  * Include P0064 (dest=N025, w=4kg, val=110): dp[23][63]=1436 > dp[22][63]=1342 -> remaining capacity 59kg
+  * Include P0029 (dest=N018, w=4kg, val=103): dp[24][67]=1539 > dp[23][67]=1452 -> remaining capacity 63kg
+  * Exclude P0009 (dest=N036, w=13kg, val=130): dp[25][67]==dp[24][67]=1539 (lower/equal optimal value)
+  * Exclude P0040 (dest=N002, w=14kg, val=124): dp[26][67]==dp[25][67]=1539 (lower/equal optimal value)
+  * Include P0104 (dest=N020, w=5kg, val=98): dp[27][72]=1637 > dp[26][72]=1563 -> remaining capacity 67kg
+  * Exclude P0008 (dest=N030, w=8kg, val=119): dp[28][72]==dp[27][72]=1637 (lower/equal optimal value)
+  * Include P0110 (dest=N035, w=1kg, val=85): dp[29][73]=1722 > dp[28][73]=1644 -> remaining capacity 72kg
+  * Include P0032 (dest=N025, w=4kg, val=72): dp[30][77]=1794 > dp[29][77]=1748 -> remaining capacity 73kg
+  * Exclude P0101 (dest=N003, w=13kg, val=118): dp[31][77]==dp[30][77]=1794 (lower/equal optimal value)
+  * Exclude P0066 (dest=N034, w=12kg, val=100): dp[32][77]==dp[31][77]=1794 (lower/equal optimal value)
+  * Include P0031 (dest=N012, w=3kg, val=78): dp[33][80]=1872 > dp[32][80]=1815 -> remaining capacity 77kg
+  * Exclude P0034 (dest=N008, w=15kg, val=120): dp[34][80]==dp[33][80]=1872 (lower/equal optimal value)
+  * Exclude P0068 (dest=N008, w=9kg, val=109): dp[35][80]==dp[34][80]=1872 (lower/equal optimal value)
+  * Include P0120 (dest=N020, w=5kg, val=94): dp[36][85]=1966 > dp[35][85]=1919 -> remaining capacity 80kg
+  * Exclude P0039 (dest=N030, w=13kg, val=115): dp[37][85]==dp[36][85]=1966 (lower/equal optimal value)
+  * Exclude P0096 (dest=N023, w=9kg, val=108): dp[38][85]==dp[37][85]=1966 (lower/equal optimal value)
+  * Exclude P0094 (dest=N015, w=8kg, val=94): dp[39][85]==dp[38][85]=1966 (lower/equal optimal value)
+  * Exclude P0037 (dest=N020, w=11kg, val=93): dp[40][85]==dp[39][85]=1966 (lower/equal optimal value)
+  * Include P0042 (dest=N017, w=1kg, val=75): dp[41][86]=2041 > dp[40][86]=1973 -> remaining capacity 85kg
+  * Exclude P0001 (dest=N011, w=11kg, val=95): dp[42][86]==dp[41][86]=2041 (lower/equal optimal value)
+  * Exclude P0056 (dest=N003, w=12kg, val=95): dp[43][86]==dp[42][86]=2041 (lower/equal optimal value)
+  * Exclude P0105 (dest=N007, w=7kg, val=89): dp[44][86]==dp[43][86]=2041 (lower/equal optimal value)
+  * Exclude P0106 (dest=N034, w=11kg, val=111): dp[45][86]==dp[44][86]=2041 (lower/equal optimal value)
+  * Exclude P0097 (dest=N021, w=15kg, val=110): dp[46][86]==dp[45][86]=2041 (lower/equal optimal value)
+  * Exclude P0038 (dest=N007, w=7kg, val=96): dp[47][86]==dp[46][86]=2041 (lower/equal optimal value)
+  * Exclude P0036 (dest=N029, w=12kg, val=101): dp[48][86]==dp[47][86]=2041 (lower/equal optimal value)
+  * Exclude P0111 (dest=N034, w=8kg, val=98): dp[49][86]==dp[48][86]=2041 (lower/equal optimal value)
+  * Include P0078 (dest=N010, w=6kg, val=95): dp[50][92]=2136 > dp[49][92]=2099 -> remaining capacity 86kg
+  * Exclude P0061 (dest=N015, w=10kg, val=112): dp[51][92]==dp[50][92]=2136 (lower/equal optimal value)
+  * Exclude P0025 (dest=N009, w=14kg, val=111): dp[52][92]==dp[51][92]=2136 (lower/equal optimal value)
+  * Exclude P0052 (dest=N025, w=7kg, val=91): dp[53][92]==dp[52][92]=2136 (lower/equal optimal value)
+  * Include P0092 (dest=N033, w=5kg, val=96): dp[54][97]=2232 > dp[53][97]=2184 -> remaining capacity 92kg
+  * Exclude P0017 (dest=N012, w=10kg, val=109): dp[55][97]==dp[54][97]=2232 (lower/equal optimal value)
+  * Exclude P0083 (dest=N019, w=7kg, val=85): dp[56][97]==dp[55][97]=2232 (lower/equal optimal value)
+  * Exclude P0086 (dest=N018, w=6kg, val=85): dp[57][97]==dp[56][97]=2232 (lower/equal optimal value)
+  * Exclude P0057 (dest=N006, w=7kg, val=81): dp[58][97]==dp[57][97]=2232 (lower/equal optimal value)
+  * Exclude P0084 (dest=N004, w=15kg, val=127): dp[59][97]==dp[58][97]=2232 (lower/equal optimal value)
+  * Exclude P0004 (dest=N013, w=14kg, val=114): dp[60][97]==dp[59][97]=2232 (lower/equal optimal value)
+  * Include P0070 (dest=N012, w=4kg, val=78): dp[61][101]=2310 > dp[60][101]=2279 -> remaining capacity 97kg
+  * Exclude P0090 (dest=N001, w=15kg, val=97): dp[62][101]==dp[61][101]=2310 (lower/equal optimal value)
+  * Exclude P0058 (dest=N029, w=13kg, val=94): dp[63][101]==dp[62][101]=2310 (lower/equal optimal value)
+  * Exclude P0077 (dest=N011, w=11kg, val=86): dp[64][101]==dp[63][101]=2310 (lower/equal optimal value)
+  * Exclude P0119 (dest=N010, w=12kg, val=98): dp[65][101]==dp[64][101]=2310 (lower/equal optimal value)
+  * Exclude P0099 (dest=N032, w=10kg, val=90): dp[66][101]==dp[65][101]=2310 (lower/equal optimal value)
+  * Exclude P0107 (dest=N037, w=14kg, val=103): dp[67][101]==dp[66][101]=2310 (lower/equal optimal value)
+  * Exclude P0003 (dest=N013, w=11kg, val=89): dp[68][101]==dp[67][101]=2310 (lower/equal optimal value)
+  * Exclude P0016 (dest=N034, w=8kg, val=67): dp[69][101]==dp[68][101]=2310 (lower/equal optimal value)
+  * Include P0043 (dest=N014, w=2kg, val=69): dp[70][103]=2379 > dp[69][103]=2334 -> remaining capacity 101kg
+  * Exclude P0063 (dest=N003, w=15kg, val=89): dp[71][103]==dp[70][103]=2379 (lower/equal optimal value)
+  * Exclude P0028 (dest=N029, w=11kg, val=99): dp[72][103]==dp[71][103]=2379 (lower/equal optimal value)
+  * Exclude P0072 (dest=N032, w=13kg, val=104): dp[73][103]==dp[72][103]=2379 (lower/equal optimal value)
+  * Exclude P0100 (dest=N030, w=11kg, val=80): dp[74][103]==dp[73][103]=2379 (lower/equal optimal value)
+  * Exclude P0082 (dest=N009, w=9kg, val=75): dp[75][103]==dp[74][103]=2379 (lower/equal optimal value)
+  * Exclude P0013 (dest=N005, w=15kg, val=90): dp[76][103]==dp[75][103]=2379 (lower/equal optimal value)
+  * Exclude P0080 (dest=N036, w=13kg, val=89): dp[77][103]==dp[76][103]=2379 (lower/equal optimal value)
+  * Exclude P0048 (dest=N016, w=7kg, val=79): dp[78][103]==dp[77][103]=2379 (lower/equal optimal value)
+  * Exclude P0050 (dest=N009, w=14kg, val=88): dp[79][103]==dp[78][103]=2379 (lower/equal optimal value)
+  * Exclude P0069 (dest=N031, w=12kg, val=86): dp[80][103]==dp[79][103]=2379 (lower/equal optimal value)
+  * Exclude P0033 (dest=N037, w=9kg, val=73): dp[81][103]==dp[80][103]=2379 (lower/equal optimal value)
+  * Exclude P0060 (dest=N036, w=11kg, val=74): dp[82][103]==dp[81][103]=2379 (lower/equal optimal value)
+  * Exclude P0022 (dest=N037, w=9kg, val=87): dp[83][103]==dp[82][103]=2379 (lower/equal optimal value)
+  * Include P0117 (dest=N028, w=5kg, val=76): dp[84][108]=2455 > dp[83][108]=2427 -> remaining capacity 103kg
+  * Exclude P0102 (dest=N033, w=11kg, val=96): dp[85][108]==dp[84][108]=2455 (lower/equal optimal value)
+  * Exclude P0085 (dest=N007, w=6kg, val=61): dp[86][108]==dp[85][108]=2455 (lower/equal optimal value)
+  * Exclude P0030 (dest=N003, w=15kg, val=110): dp[87][108]==dp[86][108]=2455 (lower/equal optimal value)
+  * Include P0088 (dest=N012, w=3kg, val=66): dp[88][111]=2521 > dp[87][111]=2498 -> remaining capacity 108kg
+  * Exclude P0047 (dest=N032, w=5kg, val=44): dp[89][111]==dp[88][111]=2521 (lower/equal optimal value)
+  * Exclude P0103 (dest=N037, w=14kg, val=75): dp[90][111]==dp[89][111]=2521 (lower/equal optimal value)
+  * Exclude P0010 (dest=N030, w=9kg, val=64): dp[91][111]==dp[90][111]=2521 (lower/equal optimal value)
+  * Exclude P0006 (dest=N015, w=7kg, val=44): dp[92][111]==dp[91][111]=2521 (lower/equal optimal value)
+  * Exclude P0071 (dest=N032, w=3kg, val=36): dp[93][111]==dp[92][111]=2521 (lower/equal optimal value)
+  * Exclude P0027 (dest=N029, w=11kg, val=79): dp[94][111]==dp[93][111]=2521 (lower/equal optimal value)
+  * Exclude P0055 (dest=N018, w=15kg, val=73): dp[95][111]==dp[94][111]=2521 (lower/equal optimal value)
+  * Exclude P0108 (dest=N034, w=12kg, val=59): dp[96][111]==dp[95][111]=2521 (lower/equal optimal value)
+  * Include P0076 (dest=N027, w=1kg, val=51): dp[97][112]=2572 > dp[96][112]=2530 -> remaining capacity 111kg
+  * Exclude P0021 (dest=N025, w=11kg, val=73): dp[98][112]==dp[97][112]=2572 (lower/equal optimal value)
+  * Exclude P0051 (dest=N001, w=11kg, val=66): dp[99][112]==dp[98][112]=2572 (lower/equal optimal value)
+  * Exclude P0019 (dest=N033, w=9kg, val=65): dp[100][112]==dp[99][112]=2572 (lower/equal optimal value)
+  * Exclude P0087 (dest=N026, w=13kg, val=63): dp[101][112]==dp[100][112]=2572 (lower/equal optimal value)
+  * Exclude P0089 (dest=N013, w=12kg, val=79): dp[102][112]==dp[101][112]=2572 (lower/equal optimal value)
+  * Include P0095 (dest=N015, w=2kg, val=41): dp[103][114]=2613 > dp[102][114]=2596 -> remaining capacity 112kg
+  * Exclude P0041 (dest=N029, w=12kg, val=61): dp[104][114]==dp[103][114]=2613 (lower/equal optimal value)
+  * Exclude P0113 (dest=N027, w=6kg, val=51): dp[105][114]==dp[104][114]=2613 (lower/equal optimal value)
+  * Exclude P0093 (dest=N029, w=10kg, val=57): dp[106][114]==dp[105][114]=2613 (lower/equal optimal value)
+  * Exclude P0002 (dest=N021, w=5kg, val=56): dp[107][114]==dp[106][114]=2613 (lower/equal optimal value)
+  * Exclude P0053 (dest=N017, w=11kg, val=81): dp[108][114]==dp[107][114]=2613 (lower/equal optimal value)
+  * Exclude P0007 (dest=N020, w=8kg, val=50): dp[109][114]==dp[108][114]=2613 (lower/equal optimal value)
+  * Exclude P0073 (dest=N021, w=9kg, val=59): dp[110][114]==dp[109][114]=2613 (lower/equal optimal value)
+  * Exclude P0115 (dest=N036, w=3kg, val=34): dp[111][114]==dp[110][114]=2613 (lower/equal optimal value)
+  * Exclude P0074 (dest=N018, w=14kg, val=68): dp[112][114]==dp[111][114]=2613 (lower/equal optimal value)
+  * Exclude P0062 (dest=N038, w=8kg, val=68): dp[113][114]==dp[112][114]=2613 (lower/equal optimal value)
+  * Exclude P0046 (dest=N020, w=6kg, val=46): dp[114][114]==dp[113][114]=2613 (lower/equal optimal value)
+  * Include P0054 (dest=N026, w=2kg, val=36): dp[115][116]=2649 > dp[114][116]=2637 -> remaining capacity 114kg
+  * Exclude P0014 (dest=N012, w=5kg, val=48): dp[116][116]==dp[115][116]=2649 (lower/equal optimal value)
+  * Exclude P0118 (dest=N029, w=4kg, val=37): dp[117][116]==dp[116][116]=2649 (lower/equal optimal value)
+  * Exclude P0012 (dest=N009, w=4kg, val=52): dp[118][116]==dp[117][116]=2649 (lower/equal optimal value)
+  * Include P0098 (dest=N038, w=4kg, val=55): dp[119][120]=2704 > dp[118][120]=2701 -> remaining capacity 116kg
+  * Exclude P0015 (dest=N036, w=3kg, val=41): dp[120][120]==dp[119][120]=2704 (lower/equal optimal value)
+
+Selected Packing Plan:
+  [+] P0079 -> N024 (weight=1kg, value=97, prio=1)
+  [+] P0049 -> N028 (weight=6kg, value=116, prio=1)
+  [+] P0020 -> N026 (weight=5kg, value=101, prio=1)
+  [+] P0011 -> N022 (weight=6kg, value=109, prio=1)
+  [+] P0024 -> N006 (weight=6kg, value=105, prio=1)
+  [+] P0026 -> N018 (weight=2kg, value=88, prio=1)
+  [+] P0067 -> N015 (weight=7kg, value=112, prio=1)
+  [+] P0109 -> N029 (weight=4kg, value=93, prio=1)
+  [+] P0035 -> N005 (weight=3kg, value=98, prio=1)
+  [+] P0075 -> N002 (weight=3kg, value=95, prio=1)
+  [+] P0112 -> N009 (weight=7kg, value=114, prio=1)
+  [+] P0045 -> N019 (weight=6kg, value=98, prio=1)
+  [+] P0116 -> N020 (weight=3kg, value=100, prio=1)
+  [+] P0064 -> N025 (weight=4kg, value=110, prio=1)
+  [+] P0029 -> N018 (weight=4kg, value=103, prio=1)
+  [+] P0104 -> N020 (weight=5kg, value=98, prio=1)
+  [+] P0110 -> N035 (weight=1kg, value=85, prio=2)
+  [+] P0032 -> N025 (weight=4kg, value=72, prio=2)
+  [+] P0031 -> N012 (weight=3kg, value=78, prio=2)
+  [+] P0120 -> N020 (weight=5kg, value=94, prio=2)
+  [+] P0042 -> N017 (weight=1kg, value=75, prio=2)
+  [+] P0078 -> N010 (weight=6kg, value=95, prio=2)
+  [+] P0092 -> N033 (weight=5kg, value=96, prio=2)
+  [+] P0070 -> N012 (weight=4kg, value=78, prio=2)
+  [+] P0043 -> N014 (weight=2kg, value=69, prio=3)
+  [+] P0117 -> N028 (weight=5kg, value=76, prio=3)
+  [+] P0088 -> N012 (weight=3kg, value=66, prio=3)
+  [+] P0076 -> N027 (weight=1kg, value=51, prio=4)
+  [+] P0095 -> N015 (weight=2kg, value=41, prio=4)
+  [+] P0054 -> N026 (weight=2kg, value=36, prio=4)
+  [+] P0098 -> N038 (weight=4kg, value=55, prio=4)
+  [-] P0091 -> N012 (weight=14kg, value=128) [Deferred]
+  [-] P0081 -> N012 (weight=10kg, value=108) [Deferred]
+  [-] P0023 -> N015 (weight=15kg, value=128) [Deferred]
+  [-] P0114 -> N035 (weight=8kg, value=109) [Deferred]
+  [-] P0065 -> N003 (weight=13kg, value=127) [Deferred]
+  [-] P0005 -> N005 (weight=8kg, value=105) [Deferred]
+  [-] P0044 -> N012 (weight=12kg, value=113) [Deferred]
+  [-] P0059 -> N013 (weight=12kg, value=127) [Deferred]
+  [-] P0018 -> N014 (weight=12kg, value=136) [Deferred]
+  [-] P0009 -> N036 (weight=13kg, value=130) [Deferred]
+  [-] P0040 -> N002 (weight=14kg, value=124) [Deferred]
+  [-] P0008 -> N030 (weight=8kg, value=119) [Deferred]
+  [-] P0101 -> N003 (weight=13kg, value=118) [Deferred]
+  [-] P0066 -> N034 (weight=12kg, value=100) [Deferred]
+  [-] P0034 -> N008 (weight=15kg, value=120) [Deferred]
+  [-] P0068 -> N008 (weight=9kg, value=109) [Deferred]
+  [-] P0039 -> N030 (weight=13kg, value=115) [Deferred]
+  [-] P0096 -> N023 (weight=9kg, value=108) [Deferred]
+  [-] P0094 -> N015 (weight=8kg, value=94) [Deferred]
+  [-] P0037 -> N020 (weight=11kg, value=93) [Deferred]
+  [-] P0001 -> N011 (weight=11kg, value=95) [Deferred]
+  [-] P0056 -> N003 (weight=12kg, value=95) [Deferred]
+  [-] P0105 -> N007 (weight=7kg, value=89) [Deferred]
+  [-] P0106 -> N034 (weight=11kg, value=111) [Deferred]
+  [-] P0097 -> N021 (weight=15kg, value=110) [Deferred]
+  [-] P0038 -> N007 (weight=7kg, value=96) [Deferred]
+  [-] P0036 -> N029 (weight=12kg, value=101) [Deferred]
+  [-] P0111 -> N034 (weight=8kg, value=98) [Deferred]
+  [-] P0061 -> N015 (weight=10kg, value=112) [Deferred]
+  [-] P0025 -> N009 (weight=14kg, value=111) [Deferred]
+  [-] P0052 -> N025 (weight=7kg, value=91) [Deferred]
+  [-] P0017 -> N012 (weight=10kg, value=109) [Deferred]
+  [-] P0083 -> N019 (weight=7kg, value=85) [Deferred]
+  [-] P0086 -> N018 (weight=6kg, value=85) [Deferred]
+  [-] P0057 -> N006 (weight=7kg, value=81) [Deferred]
+  [-] P0084 -> N004 (weight=15kg, value=127) [Deferred]
+  [-] P0004 -> N013 (weight=14kg, value=114) [Deferred]
+  [-] P0090 -> N001 (weight=15kg, value=97) [Deferred]
+  [-] P0058 -> N029 (weight=13kg, value=94) [Deferred]
+  [-] P0077 -> N011 (weight=11kg, value=86) [Deferred]
+  [-] P0119 -> N010 (weight=12kg, value=98) [Deferred]
+  [-] P0099 -> N032 (weight=10kg, value=90) [Deferred]
+  [-] P0107 -> N037 (weight=14kg, value=103) [Deferred]
+  [-] P0003 -> N013 (weight=11kg, value=89) [Deferred]
+  [-] P0016 -> N034 (weight=8kg, value=67) [Deferred]
+  [-] P0063 -> N003 (weight=15kg, value=89) [Deferred]
+  [-] P0028 -> N029 (weight=11kg, value=99) [Deferred]
+  [-] P0072 -> N032 (weight=13kg, value=104) [Deferred]
+  [-] P0100 -> N030 (weight=11kg, value=80) [Deferred]
+  [-] P0082 -> N009 (weight=9kg, value=75) [Deferred]
+  [-] P0013 -> N005 (weight=15kg, value=90) [Deferred]
+  [-] P0080 -> N036 (weight=13kg, value=89) [Deferred]
+  [-] P0048 -> N016 (weight=7kg, value=79) [Deferred]
+  [-] P0050 -> N009 (weight=14kg, value=88) [Deferred]
+  [-] P0069 -> N031 (weight=12kg, value=86) [Deferred]
+  [-] P0033 -> N037 (weight=9kg, value=73) [Deferred]
+  [-] P0060 -> N036 (weight=11kg, value=74) [Deferred]
+  [-] P0022 -> N037 (weight=9kg, value=87) [Deferred]
+  [-] P0102 -> N033 (weight=11kg, value=96) [Deferred]
+  [-] P0085 -> N007 (weight=6kg, value=61) [Deferred]
+  [-] P0030 -> N003 (weight=15kg, value=110) [Deferred]
+  [-] P0047 -> N032 (weight=5kg, value=44) [Deferred]
+  [-] P0103 -> N037 (weight=14kg, value=75) [Deferred]
+  [-] P0010 -> N030 (weight=9kg, value=64) [Deferred]
+  [-] P0006 -> N015 (weight=7kg, value=44) [Deferred]
+  [-] P0071 -> N032 (weight=3kg, value=36) [Deferred]
+  [-] P0027 -> N029 (weight=11kg, value=79) [Deferred]
+  [-] P0055 -> N018 (weight=15kg, value=73) [Deferred]
+  [-] P0108 -> N034 (weight=12kg, value=59) [Deferred]
+  [-] P0021 -> N025 (weight=11kg, value=73) [Deferred]
+  [-] P0051 -> N001 (weight=11kg, value=66) [Deferred]
+  [-] P0019 -> N033 (weight=9kg, value=65) [Deferred]
+  [-] P0087 -> N026 (weight=13kg, value=63) [Deferred]
+  [-] P0089 -> N013 (weight=12kg, value=79) [Deferred]
+  [-] P0041 -> N029 (weight=12kg, value=61) [Deferred]
+  [-] P0113 -> N027 (weight=6kg, value=51) [Deferred]
+  [-] P0093 -> N029 (weight=10kg, value=57) [Deferred]
+  [-] P0002 -> N021 (weight=5kg, value=56) [Deferred]
+  [-] P0053 -> N017 (weight=11kg, value=81) [Deferred]
+  [-] P0007 -> N020 (weight=8kg, value=50) [Deferred]
+  [-] P0073 -> N021 (weight=9kg, value=59) [Deferred]
+  [-] P0115 -> N036 (weight=3kg, value=34) [Deferred]
+  [-] P0074 -> N018 (weight=14kg, value=68) [Deferred]
+  [-] P0062 -> N038 (weight=8kg, value=68) [Deferred]
+  [-] P0046 -> N020 (weight=6kg, value=46) [Deferred]
+  [-] P0014 -> N012 (weight=5kg, value=48) [Deferred]
+  [-] P0118 -> N029 (weight=4kg, value=37) [Deferred]
+  [-] P0012 -> N009 (weight=4kg, value=52) [Deferred]
+  [-] P0015 -> N036 (weight=3kg, value=41) [Deferred]
+
+Packing Summary  : 31/120 parcels | Weight = 120/120 kg (100.0%) | Total Utility Value = 2704
+
+--- PHASE 3: SHORTEST PATHS (DIJKSTRA) & ROUTE PLAN (NEAREST-NEIGHBOR TSP) ---
+Shortest Paths from HUB:
+  HUB -> N002             :  10.0 km  via HUB -> N002
+  HUB -> N005             :   1.9 km  via HUB -> N005
+  HUB -> N006             :  10.7 km  via HUB -> N009 -> N006
+  HUB -> N009             :   6.8 km  via HUB -> N009
+  HUB -> N010             :  18.1 km  via HUB -> N008 -> N010
+  HUB -> N012             :  14.9 km  via HUB -> N009 -> N022 -> N020 -> N012
+  HUB -> N014             :   9.8 km  via HUB -> N008 -> N014
+  HUB -> N015             :   4.2 km  via HUB -> N015
+  HUB -> N017             :  22.0 km  via HUB -> N001 -> N017
+  HUB -> N018             :  28.8 km  via HUB -> N013 -> N018
+  HUB -> N019             :  21.6 km  via HUB -> N019
+  HUB -> N020             :  11.6 km  via HUB -> N009 -> N022 -> N020
+  HUB -> N022             :   8.8 km  via HUB -> N009 -> N022
+  HUB -> N024             :  18.3 km  via HUB -> N002 -> N031 -> N024
+  HUB -> N025             :  11.6 km  via HUB -> N015 -> N021 -> N025
+  HUB -> N026             :   9.3 km  via HUB -> N008 -> N026
+  HUB -> N027             :  21.4 km  via HUB -> N005 -> N016 -> N027
+  HUB -> N028             :  14.4 km  via HUB -> N008 -> N028
+  HUB -> N029             :  20.8 km  via HUB -> N009 -> N006 -> N029
+  HUB -> N033             :  14.1 km  via HUB -> N037 -> N033
+  HUB -> N035             :  16.6 km  via HUB -> N008 -> N026 -> N035
+  HUB -> N038             :  23.5 km  via HUB -> N002 -> N004 -> N038
+
+Ordered Delivery Route Sequence:
+  HUB -> N005 -> N015 -> N009 -> N022 -> N020 -> N012 -> N038 -> N028 -> N026 -> N002 -> N024 -> N027 -> N033 -> N029 -> N006 -> N035 -> N017 -> N025 -> N014 -> N010 -> N018 -> N019 -> HUB
+
+Leg-by-Leg Road Navigation:
+  Leg 1: HUB -> N005 (1.9 km) [Road path: HUB -> N005]
+  Leg 2: N005 -> N015 (6.1 km) [Road path: N005 -> HUB -> N015]
+  Leg 3: N015 -> N009 (4.9 km) [Road path: N015 -> N009]
+  Leg 4: N009 -> N022 (2.0 km) [Road path: N009 -> N022]
+  Leg 5: N022 -> N020 (2.8 km) [Road path: N022 -> N020]
+  Leg 6: N020 -> N012 (3.3 km) [Road path: N020 -> N012]
+  Leg 7: N012 -> N038 (9.2 km) [Road path: N012 -> N038]
+  Leg 8: N038 -> N028 (12.7 km) [Road path: N038 -> N028]
+  Leg 9: N028 -> N026 (14.7 km) [Road path: N028 -> N008 -> N026]
+  Leg 10: N026 -> N002 (4.7 km) [Road path: N026 -> N002]
+  Leg 11: N002 -> N024 (8.3 km) [Road path: N002 -> N031 -> N024]
+  Leg 12: N024 -> N027 (12.7 km) [Road path: N024 -> N027]
+  Leg 13: N027 -> N033 (11.9 km) [Road path: N027 -> N007 -> N033]
+  Leg 14: N033 -> N029 (15.5 km) [Road path: N033 -> N007 -> N029]
+  Leg 15: N029 -> N006 (10.1 km) [Road path: N029 -> N006]
+  Leg 16: N006 -> N035 (12.8 km) [Road path: N006 -> N035]
+  Leg 17: N035 -> N017 (7.8 km) [Road path: N035 -> N001 -> N017]
+  Leg 18: N017 -> N025 (12.4 km) [Road path: N017 -> N001 -> N025]
+  Leg 19: N025 -> N014 (13.1 km) [Road path: N025 -> N014]
+  Leg 20: N014 -> N010 (18.9 km) [Road path: N014 -> N008 -> N010]
+  Leg 21: N010 -> N018 (35.5 km) [Road path: N010 -> N029 -> N013 -> N018]
+  Leg 22: N018 -> N019 (34.0 km) [Road path: N018 -> N013 -> N034 -> N019]
+  Leg 23: N019 -> HUB (21.6 km) [Road path: N019 -> HUB]
+
+Total Route Distance : 276.90 km
+
+--- RUNTIME BREAKDOWN ---
+  sorting_ms    : 0.4830 ms
+  knapsack_ms   : 1.6664 ms
+  routing_ms    : 2.4166 ms
+  total_ms      : 4.5660 ms
+================================================================================

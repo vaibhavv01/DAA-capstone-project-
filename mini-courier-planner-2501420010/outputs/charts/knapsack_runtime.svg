@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410.0" y="30" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" fill="#0f172a">0/1 Knapsack DP Runtime vs Capacity W (n=80)</text>
+<line x1="85" y1="365.0" x2="780" y2="365.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="369.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">0.00</text>
+<line x1="85" y1="305.0" x2="780" y2="305.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="309.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">1.59</text>
+<line x1="85" y1="245.0" x2="780" y2="245.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="249.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">3.18</text>
+<line x1="85" y1="185.0" x2="780" y2="185.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="189.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">4.77</text>
+<line x1="85" y1="125.0" x2="780" y2="125.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="129.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">6.36</text>
+<line x1="85" y1="65.0" x2="780" y2="65.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="75" y="69.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">7.95</text>
+<line x1="85" y1="65" x2="85" y2="365" stroke="#334155" stroke-width="1.5"/>
+<line x1="85" y1="365" x2="780" y2="365" stroke="#334155" stroke-width="1.5"/>
+<line x1="85.0" y1="365" x2="85.0" y2="370" stroke="#334155" stroke-width="1"/>
+<text x="85.0" y="387" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">25</text>
+<line x1="258.8" y1="365" x2="258.8" y2="370" stroke="#334155" stroke-width="1"/>
+<text x="258.8" y="387" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">50</text>
+<line x1="432.5" y1="365" x2="432.5" y2="370" stroke="#334155" stroke-width="1"/>
+<text x="432.5" y="387" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">100</text>
+<line x1="606.2" y1="365" x2="606.2" y2="370" stroke="#334155" stroke-width="1"/>
+<text x="606.2" y="387" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">200</text>
+<line x1="780.0" y1="365" x2="780.0" y2="370" stroke="#334155" stroke-width="1"/>
+<text x="780.0" y="387" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">400</text>
+<text x="432.5" y="418" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Vehicle Capacity W (kg)</text>
+<text x="22" y="215.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" transform="rotate(-90 22 215.0)">Runtime (ms)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="85.0,339.9 258.8,337.1 432.5,325.7 606.2,253.2 780.0,125.6"/>
+<circle cx="85.0" cy="339.9" r="4" fill="#2563eb"/>
+<circle cx="258.8" cy="337.1" r="4" fill="#2563eb"/>
+<circle cx="432.5" cy="325.7" r="4" fill="#2563eb"/>
+<circle cx="606.2" cy="253.2" r="4" fill="#2563eb"/>
+<circle cx="780.0" cy="125.6" r="4" fill="#2563eb"/>
+<rect x="85" y="432" width="14" height="10" rx="2" fill="#2563eb"/>
+<text x="105" y="441" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e293b">2D DP Table O(nW) space</text>
+<polyline fill="none" stroke="#10b981" stroke-width="2.5" points="85.0,351.0 258.8,333.7 432.5,299.6 606.2,236.9 780.0,97.1"/>
+<circle cx="85.0" cy="351.0" r="4" fill="#10b981"/>
+<circle cx="258.8" cy="333.7" r="4" fill="#10b981"/>
+<circle cx="432.5" cy="299.6" r="4" fill="#10b981"/>
+<circle cx="606.2" cy="236.9" r="4" fill="#10b981"/>
+<circle cx="780.0" cy="97.1" r="4" fill="#10b981"/>
+<rect x="309" y="432" width="14" height="10" rx="2" fill="#10b981"/>
+<text x="329" y="441" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1e293b">1D DP Bitmask O(W) space</text>
+</svg>

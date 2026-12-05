@@ -1,0 +1,84 @@
+================================================================================
+  K.R. MANGALAM UNIVERSITY, GURUGRAM, HARYANA
+  Course   : Design & Analysis of Algorithms (ETCCDA302)
+  Project  : Capstone Assignment - Mini-Courier Planner
+  Student  : Vaibhav  |  Roll No: 2501420010
+  Programme: B.Tech CSE Data Science (Section A)
+  Faculty  : Dr. Shweta Agarwal
+================================================================================
+Dataset          : Gurugram_City_Small
+Hub Node         : HUB
+Vehicle Capacity : 20 kg
+Total Parcels    : 8
+
+--- PHASE 2A: PACKAGE PRIORITIZATION (MERGE SORT) ---
+ID      Destination      Prio DL(h) Wt(kg)  Value  Val/Wt  Description
+--------------------------------------------------------------------------------
+P101    Sector_14           1     2      4     50   12.50  Medical Diagnostic Kit
+P102    CyberHub            1     3      6     65   10.83  Enterprise Server SSD
+P103    MG_Road             2     4      5     55   11.00  Signed Legal Contracts
+P104    Sohna_Road          2     5      8     70    8.75  University Lab Sensor Rig
+P105    Udyog_Vihar         2     6      7     62    8.86  Prototype PCB Assembly
+P106    Golf_Course_Rd      3     7      3     32   10.67  Retail Electronics Parcel
+P107    Sector_56           3     8      9     68    7.56  Office Laser Printer
+P108    CyberHub            4    12      5     40    8.00  Corporate Stationery Pack
+
+--- PHASE 2B: BOX FILLING (0/1 KNAPSACK DYNAMIC PROGRAMMING) ---
+Item \ Cap   0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19  20
+----------------------------------------------------------------------------------------------
+0 (none)     0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+P101         0   0   0   0  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50  50
+P102         0   0   0   0  50  50  65  65  65  65 115 115 115 115 115 115 115 115 115 115 115
+P103         0   0   0   0  50  55  65  65  65 105 115 120 120 120 120 170 170 170 170 170 170
+P104         0   0   0   0  50  55  65  65  70 105 115 120 120 125 135 170 170 175 185 190 190
+P105         0   0   0   0  50  55  65  65  70 105 115 120 120 127 135 170 170 177 185 190 190
+P106         0   0   0  32  50  55  65  82  87 105 115 120 137 147 152 170 170 177 202 202 209
+P107         0   0   0  32  50  55  65  82  87 105 115 120 137 147 152 170 170 177 202 202 209
+P108         0   0   0  32  50  55  65  82  87 105 115 120 137 147 152 170 170 177 202 202 210
+
+Backtracking Trace:
+  * Include P101 (dest=Sector_14, w=4kg, val=50): dp[1][4]=50 > dp[0][4]=0 -> remaining capacity 0kg
+  * Include P102 (dest=CyberHub, w=6kg, val=65): dp[2][10]=115 > dp[1][10]=50 -> remaining capacity 4kg
+  * Include P103 (dest=MG_Road, w=5kg, val=55): dp[3][15]=170 > dp[2][15]=115 -> remaining capacity 10kg
+  * Exclude P104 (dest=Sohna_Road, w=8kg, val=70): dp[4][15]==dp[3][15]=170 (lower/equal optimal value)
+  * Exclude P105 (dest=Udyog_Vihar, w=7kg, val=62): dp[5][15]==dp[4][15]=170 (lower/equal optimal value)
+  * Exclude P106 (dest=Golf_Course_Rd, w=3kg, val=32): dp[6][15]==dp[5][15]=170 (lower/equal optimal value)
+  * Exclude P107 (dest=Sector_56, w=9kg, val=68): dp[7][15]==dp[6][15]=170 (lower/equal optimal value)
+  * Include P108 (dest=CyberHub, w=5kg, val=40): dp[8][20]=210 > dp[7][20]=209 -> remaining capacity 15kg
+
+Selected Packing Plan:
+  [+] P101 -> Sector_14 (weight=4kg, value=50, prio=1)
+  [+] P102 -> CyberHub (weight=6kg, value=65, prio=1)
+  [+] P103 -> MG_Road (weight=5kg, value=55, prio=2)
+  [+] P108 -> CyberHub (weight=5kg, value=40, prio=4)
+  [-] P104 -> Sohna_Road (weight=8kg, value=70) [Deferred]
+  [-] P105 -> Udyog_Vihar (weight=7kg, value=62) [Deferred]
+  [-] P106 -> Golf_Course_Rd (weight=3kg, value=32) [Deferred]
+  [-] P107 -> Sector_56 (weight=9kg, value=68) [Deferred]
+
+Packing Summary  : 4/8 parcels | Weight = 20/20 kg (100.0%) | Total Utility Value = 210
+
+--- PHASE 3: SHORTEST PATHS (DIJKSTRA) & ROUTE PLAN (NEAREST-NEIGHBOR TSP) ---
+Shortest Paths from HUB:
+  HUB -> CyberHub         :  10.5 km  via HUB -> Udyog_Vihar -> CyberHub
+  HUB -> MG_Road          :   8.0 km  via HUB -> Sector_14 -> MG_Road
+  HUB -> Sector_14        :   4.5 km  via HUB -> Sector_14
+
+Ordered Delivery Route Sequence:
+  HUB -> Sector_14 -> MG_Road -> CyberHub -> HUB
+
+Leg-by-Leg Road Navigation:
+  Leg 1: HUB -> Sector_14 (4.5 km) [Road path: HUB -> Sector_14]
+  Leg 2: Sector_14 -> MG_Road (3.5 km) [Road path: Sector_14 -> MG_Road]
+  Leg 3: MG_Road -> CyberHub (3.0 km) [Road path: MG_Road -> CyberHub]
+  Leg 4: CyberHub -> HUB (10.5 km) [Road path: CyberHub -> Udyog_Vihar -> HUB]
+
+Total Route Distance : 21.50 km
+Exact Optimal TSP    : HUB -> Sector_14 -> MG_Road -> CyberHub -> HUB (21.50 km, NN gap = 0.00%)
+
+--- RUNTIME BREAKDOWN ---
+  sorting_ms    : 0.0750 ms
+  knapsack_ms   : 0.1352 ms
+  routing_ms    : 0.3173 ms
+  total_ms      : 0.5275 ms
+================================================================================

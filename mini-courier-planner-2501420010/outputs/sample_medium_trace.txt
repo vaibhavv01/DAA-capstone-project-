@@ -1,0 +1,146 @@
+================================================================================
+  K.R. MANGALAM UNIVERSITY, GURUGRAM, HARYANA
+  Course   : Design & Analysis of Algorithms (ETCCDA302)
+  Project  : Capstone Assignment - Mini-Courier Planner
+  Student  : Vaibhav  |  Roll No: 2501420010
+  Programme: B.Tech CSE Data Science (Section A)
+  Faculty  : Dr. Shweta Agarwal
+================================================================================
+Dataset          : sample_medium
+Hub Node         : HUB
+Vehicle Capacity : 60 kg
+Total Parcels    : 30
+
+--- PHASE 2A: PACKAGE PRIORITIZATION (MERGE SORT) ---
+ID      Destination      Prio DL(h) Wt(kg)  Value  Val/Wt  Description
+--------------------------------------------------------------------------------
+P0008   N011                1     9      9    111   12.33  Synthetic Parcel #8
+P0020   N012                1    10      1    104  104.00  Synthetic Parcel #20
+P0029   N012                1    12      9    114   12.67  Synthetic Parcel #29
+P0030   N012                1    17      4    110   27.50  Synthetic Parcel #30
+P0002   N001                1    18      4     95   23.75  Synthetic Parcel #2
+P0010   N005                1    20     14    141   10.07  Synthetic Parcel #10
+P0006   N009                1    20      4    106   26.50  Synthetic Parcel #6
+P0022   N008                1    22      7    116   16.57  Synthetic Parcel #22
+P0017   N013                1    23      1     90   90.00  Synthetic Parcel #17
+P0014   N006                2     8      4     73   18.25  Synthetic Parcel #14
+P0023   N009                2    10      6     85   14.17  Synthetic Parcel #23
+P0011   N007                2    12     13    117    9.00  Synthetic Parcel #11
+P0025   N012                2    14      5     95   19.00  Synthetic Parcel #25
+P0013   N006                2    16     13    108    8.31  Synthetic Parcel #13
+P0019   N001                2    24     15    116    7.73  Synthetic Parcel #19
+P0021   N002                3     5      7     80   11.43  Synthetic Parcel #21
+P0024   N004                3     6      7     84   12.00  Synthetic Parcel #24
+P0016   N008                3     7      4     58   14.50  Synthetic Parcel #16
+P0027   N011                3     7      4     53   13.25  Synthetic Parcel #27
+P0005   N004                3    10      8     69    8.62  Synthetic Parcel #5
+P0018   N003                3    11     15     92    6.13  Synthetic Parcel #18
+P0026   N012                3    15     14    103    7.36  Synthetic Parcel #26
+P0015   N014                3    21     11     80    7.27  Synthetic Parcel #15
+P0009   N009                3    22     15    101    6.73  Synthetic Parcel #9
+P0003   N006                4     2      1     46   46.00  Synthetic Parcel #3
+P0012   N010                4     5     10     54    5.40  Synthetic Parcel #12
+P0004   N014                4    13      9     68    7.56  Synthetic Parcel #4
+P0007   N009                4    16     12     71    5.92  Synthetic Parcel #7
+P0001   N013                4    16      4     54   13.50  Synthetic Parcel #1
+P0028   N004                4    23      9     56    6.22  Synthetic Parcel #28
+
+--- PHASE 2B: BOX FILLING (0/1 KNAPSACK DYNAMIC PROGRAMMING) ---
+Backtracking Trace:
+  * Include P0008 (dest=N011, w=9kg, val=111): dp[1][10]=111 > dp[0][10]=0 -> remaining capacity 1kg
+  * Include P0020 (dest=N012, w=1kg, val=104): dp[2][11]=215 > dp[1][11]=111 -> remaining capacity 10kg
+  * Include P0029 (dest=N012, w=9kg, val=114): dp[3][20]=329 > dp[2][20]=215 -> remaining capacity 11kg
+  * Include P0030 (dest=N012, w=4kg, val=110): dp[4][24]=439 > dp[3][24]=329 -> remaining capacity 20kg
+  * Include P0002 (dest=N001, w=4kg, val=95): dp[5][28]=534 > dp[4][28]=439 -> remaining capacity 24kg
+  * Exclude P0010 (dest=N005, w=14kg, val=141): dp[6][28]==dp[5][28]=534 (lower/equal optimal value)
+  * Include P0006 (dest=N009, w=4kg, val=106): dp[7][32]=640 > dp[6][32]=564 -> remaining capacity 28kg
+  * Include P0022 (dest=N008, w=7kg, val=116): dp[8][39]=756 > dp[7][39]=670 -> remaining capacity 32kg
+  * Include P0017 (dest=N013, w=1kg, val=90): dp[9][40]=846 > dp[8][40]=756 -> remaining capacity 39kg
+  * Include P0014 (dest=N006, w=4kg, val=73): dp[10][44]=919 > dp[9][44]=876 -> remaining capacity 40kg
+  * Include P0023 (dest=N009, w=6kg, val=85): dp[11][50]=1004 > dp[10][50]=949 -> remaining capacity 44kg
+  * Exclude P0011 (dest=N007, w=13kg, val=117): dp[12][50]==dp[11][50]=1004 (lower/equal optimal value)
+  * Include P0025 (dest=N012, w=5kg, val=95): dp[13][55]=1099 > dp[12][55]=1034 -> remaining capacity 50kg
+  * Exclude P0013 (dest=N006, w=13kg, val=108): dp[14][55]==dp[13][55]=1099 (lower/equal optimal value)
+  * Exclude P0019 (dest=N001, w=15kg, val=116): dp[15][55]==dp[14][55]=1099 (lower/equal optimal value)
+  * Exclude P0021 (dest=N002, w=7kg, val=80): dp[16][55]==dp[15][55]=1099 (lower/equal optimal value)
+  * Exclude P0024 (dest=N004, w=7kg, val=84): dp[17][55]==dp[16][55]=1099 (lower/equal optimal value)
+  * Include P0016 (dest=N008, w=4kg, val=58): dp[18][59]=1157 > dp[17][59]=1152 -> remaining capacity 55kg
+  * Exclude P0027 (dest=N011, w=4kg, val=53): dp[19][59]==dp[18][59]=1157 (lower/equal optimal value)
+  * Exclude P0005 (dest=N004, w=8kg, val=69): dp[20][59]==dp[19][59]=1157 (lower/equal optimal value)
+  * Exclude P0018 (dest=N003, w=15kg, val=92): dp[21][59]==dp[20][59]=1157 (lower/equal optimal value)
+  * Exclude P0026 (dest=N012, w=14kg, val=103): dp[22][59]==dp[21][59]=1157 (lower/equal optimal value)
+  * Exclude P0015 (dest=N014, w=11kg, val=80): dp[23][59]==dp[22][59]=1157 (lower/equal optimal value)
+  * Exclude P0009 (dest=N009, w=15kg, val=101): dp[24][59]==dp[23][59]=1157 (lower/equal optimal value)
+  * Include P0003 (dest=N006, w=1kg, val=46): dp[25][60]=1203 > dp[24][60]=1183 -> remaining capacity 59kg
+  * Exclude P0012 (dest=N010, w=10kg, val=54): dp[26][60]==dp[25][60]=1203 (lower/equal optimal value)
+  * Exclude P0004 (dest=N014, w=9kg, val=68): dp[27][60]==dp[26][60]=1203 (lower/equal optimal value)
+  * Exclude P0007 (dest=N009, w=12kg, val=71): dp[28][60]==dp[27][60]=1203 (lower/equal optimal value)
+  * Exclude P0001 (dest=N013, w=4kg, val=54): dp[29][60]==dp[28][60]=1203 (lower/equal optimal value)
+  * Exclude P0028 (dest=N004, w=9kg, val=56): dp[30][60]==dp[29][60]=1203 (lower/equal optimal value)
+
+Selected Packing Plan:
+  [+] P0008 -> N011 (weight=9kg, value=111, prio=1)
+  [+] P0020 -> N012 (weight=1kg, value=104, prio=1)
+  [+] P0029 -> N012 (weight=9kg, value=114, prio=1)
+  [+] P0030 -> N012 (weight=4kg, value=110, prio=1)
+  [+] P0002 -> N001 (weight=4kg, value=95, prio=1)
+  [+] P0006 -> N009 (weight=4kg, value=106, prio=1)
+  [+] P0022 -> N008 (weight=7kg, value=116, prio=1)
+  [+] P0017 -> N013 (weight=1kg, value=90, prio=1)
+  [+] P0014 -> N006 (weight=4kg, value=73, prio=2)
+  [+] P0023 -> N009 (weight=6kg, value=85, prio=2)
+  [+] P0025 -> N012 (weight=5kg, value=95, prio=2)
+  [+] P0016 -> N008 (weight=4kg, value=58, prio=3)
+  [+] P0003 -> N006 (weight=1kg, value=46, prio=4)
+  [-] P0010 -> N005 (weight=14kg, value=141) [Deferred]
+  [-] P0011 -> N007 (weight=13kg, value=117) [Deferred]
+  [-] P0013 -> N006 (weight=13kg, value=108) [Deferred]
+  [-] P0019 -> N001 (weight=15kg, value=116) [Deferred]
+  [-] P0021 -> N002 (weight=7kg, value=80) [Deferred]
+  [-] P0024 -> N004 (weight=7kg, value=84) [Deferred]
+  [-] P0027 -> N011 (weight=4kg, value=53) [Deferred]
+  [-] P0005 -> N004 (weight=8kg, value=69) [Deferred]
+  [-] P0018 -> N003 (weight=15kg, value=92) [Deferred]
+  [-] P0026 -> N012 (weight=14kg, value=103) [Deferred]
+  [-] P0015 -> N014 (weight=11kg, value=80) [Deferred]
+  [-] P0009 -> N009 (weight=15kg, value=101) [Deferred]
+  [-] P0012 -> N010 (weight=10kg, value=54) [Deferred]
+  [-] P0004 -> N014 (weight=9kg, value=68) [Deferred]
+  [-] P0007 -> N009 (weight=12kg, value=71) [Deferred]
+  [-] P0001 -> N013 (weight=4kg, value=54) [Deferred]
+  [-] P0028 -> N004 (weight=9kg, value=56) [Deferred]
+
+Packing Summary  : 13/30 parcels | Weight = 59/60 kg (98.3%) | Total Utility Value = 1203
+
+--- PHASE 3: SHORTEST PATHS (DIJKSTRA) & ROUTE PLAN (NEAREST-NEIGHBOR TSP) ---
+Shortest Paths from HUB:
+  HUB -> N001             :  12.1 km  via HUB -> N001
+  HUB -> N006             :   9.3 km  via HUB -> N006
+  HUB -> N008             :  12.5 km  via HUB -> N014 -> N008
+  HUB -> N009             :  22.7 km  via HUB -> N014 -> N008 -> N007 -> N009
+  HUB -> N011             :  14.0 km  via HUB -> N004 -> N011
+  HUB -> N012             :  14.9 km  via HUB -> N001 -> N012
+  HUB -> N013             :  15.0 km  via HUB -> N014 -> N013
+
+Ordered Delivery Route Sequence:
+  HUB -> N006 -> N012 -> N001 -> N009 -> N008 -> N011 -> N013 -> HUB
+
+Leg-by-Leg Road Navigation:
+  Leg 1: HUB -> N006 (9.3 km) [Road path: HUB -> N006]
+  Leg 2: N006 -> N012 (8.3 km) [Road path: N006 -> N005 -> N012]
+  Leg 3: N012 -> N001 (2.8 km) [Road path: N012 -> N001]
+  Leg 4: N001 -> N009 (13.9 km) [Road path: N001 -> N005 -> N009]
+  Leg 5: N009 -> N008 (10.2 km) [Road path: N009 -> N007 -> N008]
+  Leg 6: N008 -> N011 (11.9 km) [Road path: N008 -> N010 -> N011]
+  Leg 7: N011 -> N013 (23.7 km) [Road path: N011 -> N004 -> N014 -> N013]
+  Leg 8: N013 -> HUB (15.0 km) [Road path: N013 -> N014 -> HUB]
+
+Total Route Distance : 95.10 km
+Exact Optimal TSP    : HUB -> N001 -> N012 -> N006 -> N011 -> N008 -> N009 -> N013 -> HUB (86.40 km, NN gap = 10.07%)
+
+--- RUNTIME BREAKDOWN ---
+  sorting_ms    : 0.1673 ms
+  knapsack_ms   : 0.5543 ms
+  routing_ms    : 0.7589 ms
+  total_ms      : 1.4805 ms
+================================================================================

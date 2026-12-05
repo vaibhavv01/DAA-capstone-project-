@@ -1,0 +1,103 @@
+{
+  "name": "Gurugram_City_Small",
+  "hub": "HUB",
+  "capacity": 20,
+  "directed": false,
+  "nodes": [
+    "HUB",
+    "Sector_14",
+    "CyberHub",
+    "MG_Road",
+    "Sohna_Road",
+    "Udyog_Vihar",
+    "Golf_Course_Rd",
+    "Sector_56"
+  ],
+  "edges": [
+    {"from": "HUB", "to": "Sector_14", "weight": 4.5},
+    {"from": "HUB", "to": "Sohna_Road", "weight": 6.0},
+    {"from": "HUB", "to": "Udyog_Vihar", "weight": 8.0},
+    {"from": "Sector_14", "to": "MG_Road", "weight": 3.5},
+    {"from": "Sector_14", "to": "Udyog_Vihar", "weight": 4.0},
+    {"from": "Udyog_Vihar", "to": "CyberHub", "weight": 2.5},
+    {"from": "MG_Road", "to": "CyberHub", "weight": 3.0},
+    {"from": "MG_Road", "to": "Golf_Course_Rd", "weight": 4.5},
+    {"from": "Sohna_Road", "to": "Sector_56", "weight": 5.5},
+    {"from": "Golf_Course_Rd", "to": "Sector_56", "weight": 3.0},
+    {"from": "Sohna_Road", "to": "MG_Road", "weight": 7.0}
+  ],
+  "parcels": [
+    {
+      "parcel_id": "P101",
+      "destination": "Sector_14",
+      "weight": 4,
+      "value": 50,
+      "priority": 1,
+      "deadline": 2,
+      "description": "Medical Diagnostic Kit"
+    },
+    {
+      "parcel_id": "P102",
+      "destination": "CyberHub",
+      "weight": 6,
+      "value": 65,
+      "priority": 1,
+      "deadline": 3,
+      "description": "Enterprise Server SSD"
+    },
+    {
+      "parcel_id": "P103",
+      "destination": "MG_Road",
+      "weight": 5,
+      "value": 55,
+      "priority": 2,
+      "deadline": 4,
+      "description": "Signed Legal Contracts"
+    },
+    {
+      "parcel_id": "P104",
+      "destination": "Sohna_Road",
+      "weight": 8,
+      "value": 70,
+      "priority": 2,
+      "deadline": 5,
+      "description": "University Lab Sensor Rig"
+    },
+    {
+      "parcel_id": "P105",
+      "destination": "Udyog_Vihar",
+      "weight": 7,
+      "value": 62,
+      "priority": 2,
+      "deadline": 6,
+      "description": "Prototype PCB Assembly"
+    },
+    {
+      "parcel_id": "P106",
+      "destination": "Golf_Course_Rd",
+      "weight": 3,
+      "value": 32,
+      "priority": 3,
+      "deadline": 7,
+      "description": "Retail Electronics Parcel"
+    },
+    {
+      "parcel_id": "P107",
+      "destination": "Sector_56",
+      "weight": 9,
+      "value": 68,
+      "priority": 3,
+      "deadline": 8,
+      "description": "Office Laser Printer"
+    },
+    {
+      "parcel_id": "P108",
+      "destination": "CyberHub",
+      "weight": 5,
+      "value": 40,
+      "priority": 4,
+      "deadline": 12,
+      "description": "Corporate Stationery Pack"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "sorting": {
+    "sizes": [
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "runtimes_ms": {
+      "Merge Sort": [
+        0.1044,
+        0.2156,
+        0.198,
+        0.6191,
+        1.3685,
+        6.9553
+      ],
+      "Quick Sort": [
+        0.1195,
+        0.232,
+        0.1969,
+        1.3214,
+        3.2258,
+        3.9621
+      ],
+      "Insertion Sort": [
+        0.0779,
+        0.2068,
+        0.7362,
+        3.9153,
+        12.3322,
+        56.4732
+      ]
+    }
+  },
+  "knapsack": {
+    "capacities": [
+      25,
+      50,
+      100,
+      200,
+      400
+    ],
+    "n": 80,
+    "runtimes_ms": {
+      "2D DP Table O(nW) space": [
+        0.6668,
+        0.7408,
+        1.0433,
+        2.9637,
+        6.3488
+      ],
+      "1D DP Bitmask O(W) space": [
+        0.3717,
+        0.8293,
+        1.7347,
+        3.3952,
+        7.1021
+      ]
+    }
+  },
+  "routing": {
+    "nodes": [
+      10,
+      25,
+      50,
+      100,
+      150
+    ],
+    "runtimes_ms": [
+      0.304,
+      0.5338,
+      2.2162,
+      11.2875,
+      24.6858
+    ]
+  },
+  "pipeline_breakdown_ms": {
+    "sorting_ms": 1.1132,
+    "knapsack_ms": 8.063,
+    "routing_ms": 14.0255,
+    "total_ms": 23.2017
+  },
+  "tsp_approximation_checks": [
+    {
+      "stops": 5,
+      "nn_distance": 64.9,
+      "exact_optimal_distance": 64.9,
+      "gap_pct": 0.0,
+      "exact_order": [
+        "HUB",
+        "N001",
+        "N003",
+        "N009",
+        "N008",
+        "N006",
+        "HUB"
+      ]
+    },
+    {
+      "stops": 6,
+      "nn_distance": 72.7,
+      "exact_optimal_distance": 63.6,
+      "gap_pct": 14.31,
+      "exact_order": [
+        "HUB",
+        "N005",
+        "N010",
+        "N004",
+        "N006",
+        "N007",
+        "N011",
+        "HUB"
+      ]
+    },
+    {
+      "stops": 7,
+      "nn_distance": 76.1,
+      "exact_optimal_distance": 76.1,
+      "gap_pct": 0.0,
+      "exact_order": [
+        "HUB",
+        "N005",
+        "N011",
+        "N007",
+        "N010",
+        "N006",
+        "N009",
+        "N002",
+        "HUB"
+      ]
+    }
+  ]
+}

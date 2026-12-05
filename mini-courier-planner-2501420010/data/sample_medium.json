@@ -1,0 +1,517 @@
+{
+  "name": "sample_medium",
+  "hub": "HUB",
+  "capacity": 60,
+  "directed": false,
+  "nodes": [
+    "HUB",
+    "N001",
+    "N002",
+    "N003",
+    "N004",
+    "N005",
+    "N006",
+    "N007",
+    "N008",
+    "N009",
+    "N010",
+    "N011",
+    "N012",
+    "N013",
+    "N014"
+  ],
+  "edges": [
+    {
+      "from": "HUB",
+      "to": "N001",
+      "weight": 12.1
+    },
+    {
+      "from": "HUB",
+      "to": "N003",
+      "weight": 12.7
+    },
+    {
+      "from": "HUB",
+      "to": "N004",
+      "weight": 8.6
+    },
+    {
+      "from": "HUB",
+      "to": "N002",
+      "weight": 19.4
+    },
+    {
+      "from": "HUB",
+      "to": "N014",
+      "weight": 5.4
+    },
+    {
+      "from": "HUB",
+      "to": "N010",
+      "weight": 19.6
+    },
+    {
+      "from": "HUB",
+      "to": "N006",
+      "weight": 9.3
+    },
+    {
+      "from": "N001",
+      "to": "N002",
+      "weight": 15.9
+    },
+    {
+      "from": "N001",
+      "to": "N007",
+      "weight": 9.7
+    },
+    {
+      "from": "N001",
+      "to": "N012",
+      "weight": 2.8
+    },
+    {
+      "from": "N001",
+      "to": "N005",
+      "weight": 4.5
+    },
+    {
+      "from": "N001",
+      "to": "N003",
+      "weight": 13.7
+    },
+    {
+      "from": "N002",
+      "to": "N003",
+      "weight": 20.3
+    },
+    {
+      "from": "N002",
+      "to": "N008",
+      "weight": 5.7
+    },
+    {
+      "from": "N003",
+      "to": "N005",
+      "weight": 2.1
+    },
+    {
+      "from": "N003",
+      "to": "N008",
+      "weight": 15.8
+    },
+    {
+      "from": "N003",
+      "to": "N012",
+      "weight": 13.9
+    },
+    {
+      "from": "N003",
+      "to": "N011",
+      "weight": 17.8
+    },
+    {
+      "from": "N003",
+      "to": "N006",
+      "weight": 21.7
+    },
+    {
+      "from": "N003",
+      "to": "N009",
+      "weight": 18.1
+    },
+    {
+      "from": "N003",
+      "to": "N010",
+      "weight": 19.0
+    },
+    {
+      "from": "N004",
+      "to": "N006",
+      "weight": 6.9
+    },
+    {
+      "from": "N004",
+      "to": "N010",
+      "weight": 9.0
+    },
+    {
+      "from": "N004",
+      "to": "N014",
+      "weight": 8.7
+    },
+    {
+      "from": "N004",
+      "to": "N011",
+      "weight": 5.4
+    },
+    {
+      "from": "N005",
+      "to": "N009",
+      "weight": 9.4
+    },
+    {
+      "from": "N005",
+      "to": "N012",
+      "weight": 3.1
+    },
+    {
+      "from": "N005",
+      "to": "N006",
+      "weight": 5.2
+    },
+    {
+      "from": "N005",
+      "to": "N008",
+      "weight": 19.7
+    },
+    {
+      "from": "N006",
+      "to": "N010",
+      "weight": 9.2
+    },
+    {
+      "from": "N006",
+      "to": "N014",
+      "weight": 12.4
+    },
+    {
+      "from": "N006",
+      "to": "N007",
+      "weight": 21.2
+    },
+    {
+      "from": "N007",
+      "to": "N013",
+      "weight": 9.3
+    },
+    {
+      "from": "N007",
+      "to": "N012",
+      "weight": 6.8
+    },
+    {
+      "from": "N007",
+      "to": "N008",
+      "weight": 4.7
+    },
+    {
+      "from": "N007",
+      "to": "N014",
+      "weight": 16.9
+    },
+    {
+      "from": "N007",
+      "to": "N009",
+      "weight": 5.5
+    },
+    {
+      "from": "N008",
+      "to": "N010",
+      "weight": 9.8
+    },
+    {
+      "from": "N008",
+      "to": "N014",
+      "weight": 7.1
+    },
+    {
+      "from": "N009",
+      "to": "N013",
+      "weight": 15.5
+    },
+    {
+      "from": "N010",
+      "to": "N011",
+      "weight": 2.1
+    },
+    {
+      "from": "N010",
+      "to": "N014",
+      "weight": 20.8
+    },
+    {
+      "from": "N010",
+      "to": "N012",
+      "weight": 19.2
+    },
+    {
+      "from": "N013",
+      "to": "N014",
+      "weight": 9.6
+    }
+  ],
+  "parcels": [
+    {
+      "parcel_id": "P0001",
+      "destination": "N013",
+      "weight": 4,
+      "value": 54,
+      "priority": 4,
+      "deadline": 16,
+      "description": "Synthetic Parcel #1"
+    },
+    {
+      "parcel_id": "P0002",
+      "destination": "N001",
+      "weight": 4,
+      "value": 95,
+      "priority": 1,
+      "deadline": 18,
+      "description": "Synthetic Parcel #2"
+    },
+    {
+      "parcel_id": "P0003",
+      "destination": "N006",
+      "weight": 1,
+      "value": 46,
+      "priority": 4,
+      "deadline": 2,
+      "description": "Synthetic Parcel #3"
+    },
+    {
+      "parcel_id": "P0004",
+      "destination": "N014",
+      "weight": 9,
+      "value": 68,
+      "priority": 4,
+      "deadline": 13,
+      "description": "Synthetic Parcel #4"
+    },
+    {
+      "parcel_id": "P0005",
+      "destination": "N004",
+      "weight": 8,
+      "value": 69,
+      "priority": 3,
+      "deadline": 10,
+      "description": "Synthetic Parcel #5"
+    },
+    {
+      "parcel_id": "P0006",
+      "destination": "N009",
+      "weight": 4,
+      "value": 106,
+      "priority": 1,
+      "deadline": 20,
+      "description": "Synthetic Parcel #6"
+    },
+    {
+      "parcel_id": "P0007",
+      "destination": "N009",
+      "weight": 12,
+      "value": 71,
+      "priority": 4,
+      "deadline": 16,
+      "description": "Synthetic Parcel #7"
+    },
+    {
+      "parcel_id": "P0008",
+      "destination": "N011",
+      "weight": 9,
+      "value": 111,
+      "priority": 1,
+      "deadline": 9,
+      "description": "Synthetic Parcel #8"
+    },
+    {
+      "parcel_id": "P0009",
+      "destination": "N009",
+      "weight": 15,
+      "value": 101,
+      "priority": 3,
+      "deadline": 22,
+      "description": "Synthetic Parcel #9"
+    },
+    {
+      "parcel_id": "P0010",
+      "destination": "N005",
+      "weight": 14,
+      "value": 141,
+      "priority": 1,
+      "deadline": 20,
+      "description": "Synthetic Parcel #10"
+    },
+    {
+      "parcel_id": "P0011",
+      "destination": "N007",
+      "weight": 13,
+      "value": 117,
+      "priority": 2,
+      "deadline": 12,
+      "description": "Synthetic Parcel #11"
+    },
+    {
+      "parcel_id": "P0012",
+      "destination": "N010",
+      "weight": 10,
+      "value": 54,
+      "priority": 4,
+      "deadline": 5,
+      "description": "Synthetic Parcel #12"
+    },
+    {
+      "parcel_id": "P0013",
+      "destination": "N006",
+      "weight": 13,
+      "value": 108,
+      "priority": 2,
+      "deadline": 16,
+      "description": "Synthetic Parcel #13"
+    },
+    {
+      "parcel_id": "P0014",
+      "destination": "N006",
+      "weight": 4,
+      "value": 73,
+      "priority": 2,
+      "deadline": 8,
+      "description": "Synthetic Parcel #14"
+    },
+    {
+      "parcel_id": "P0015",
+      "destination": "N014",
+      "weight": 11,
+      "value": 80,
+      "priority": 3,
+      "deadline": 21,
+      "description": "Synthetic Parcel #15"
+    },
+    {
+      "parcel_id": "P0016",
+      "destination": "N008",
+      "weight": 4,
+      "value": 58,
+      "priority": 3,
+      "deadline": 7,
+      "description": "Synthetic Parcel #16"
+    },
+    {
+      "parcel_id": "P0017",
+      "destination": "N013",
+      "weight": 1,
+      "value": 90,
+      "priority": 1,
+      "deadline": 23,
+      "description": "Synthetic Parcel #17"
+    },
+    {
+      "parcel_id": "P0018",
+      "destination": "N003",
+      "weight": 15,
+      "value": 92,
+      "priority": 3,
+      "deadline": 11,
+      "description": "Synthetic Parcel #18"
+    },
+    {
+      "parcel_id": "P0019",
+      "destination": "N001",
+      "weight": 15,
+      "value": 116,
+      "priority": 2,
+      "deadline": 24,
+      "description": "Synthetic Parcel #19"
+    },
+    {
+      "parcel_id": "P0020",
+      "destination": "N012",
+      "weight": 1,
+      "value": 104,
+      "priority": 1,
+      "deadline": 10,
+      "description": "Synthetic Parcel #20"
+    },
+    {
+      "parcel_id": "P0021",
+      "destination": "N002",
+      "weight": 7,
+      "value": 80,
+      "priority": 3,
+      "deadline": 5,
+      "description": "Synthetic Parcel #21"
+    },
+    {
+      "parcel_id": "P0022",
+      "destination": "N008",
+      "weight": 7,
+      "value": 116,
+      "priority": 1,
+      "deadline": 22,
+      "description": "Synthetic Parcel #22"
+    },
+    {
+      "parcel_id": "P0023",
+      "destination": "N009",
+      "weight": 6,
+      "value": 85,
+      "priority": 2,
+      "deadline": 10,
+      "description": "Synthetic Parcel #23"
+    },
+    {
+      "parcel_id": "P0024",
+      "destination": "N004",
+      "weight": 7,
+      "value": 84,
+      "priority": 3,
+      "deadline": 6,
+      "description": "Synthetic Parcel #24"
+    },
+    {
+      "parcel_id": "P0025",
+      "destination": "N012",
+      "weight": 5,
+      "value": 95,
+      "priority": 2,
+      "deadline": 14,
+      "description": "Synthetic Parcel #25"
+    },
+    {
+      "parcel_id": "P0026",
+      "destination": "N012",
+      "weight": 14,
+      "value": 103,
+      "priority": 3,
+      "deadline": 15,
+      "description": "Synthetic Parcel #26"
+    },
+    {
+      "parcel_id": "P0027",
+      "destination": "N011",
+      "weight": 4,
+      "value": 53,
+      "priority": 3,
+      "deadline": 7,
+      "description": "Synthetic Parcel #27"
+    },
+    {
+      "parcel_id": "P0028",
+      "destination": "N004",
+      "weight": 9,
+      "value": 56,
+      "priority": 4,
+      "deadline": 23,
+      "description": "Synthetic Parcel #28"
+    },
+    {
+      "parcel_id": "P0029",
+      "destination": "N012",
+      "weight": 9,
+      "value": 114,
+      "priority": 1,
+      "deadline": 12,
+      "description": "Synthetic Parcel #29"
+    },
+    {
+      "parcel_id": "P0030",
+      "destination": "N012",
+      "weight": 4,
+      "value": 110,
+      "priority": 1,
+      "deadline": 17,
+      "description": "Synthetic Parcel #30"
+    }
+  ]
+}

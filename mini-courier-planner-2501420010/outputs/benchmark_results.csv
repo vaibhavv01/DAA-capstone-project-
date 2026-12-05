@@ -1,0 +1,34 @@
+Category,Parameter,Algorithm,Runtime_ms
+Sorting,n=25,Merge Sort,0.1044
+Sorting,n=25,Quick Sort,0.1195
+Sorting,n=25,Insertion Sort,0.0779
+Sorting,n=50,Merge Sort,0.2156
+Sorting,n=50,Quick Sort,0.232
+Sorting,n=50,Insertion Sort,0.2068
+Sorting,n=100,Merge Sort,0.198
+Sorting,n=100,Quick Sort,0.1969
+Sorting,n=100,Insertion Sort,0.7362
+Sorting,n=250,Merge Sort,0.6191
+Sorting,n=250,Quick Sort,1.3214
+Sorting,n=250,Insertion Sort,3.9153
+Sorting,n=500,Merge Sort,1.3685
+Sorting,n=500,Quick Sort,3.2258
+Sorting,n=500,Insertion Sort,12.3322
+Sorting,n=1000,Merge Sort,6.9553
+Sorting,n=1000,Quick Sort,3.9621
+Sorting,n=1000,Insertion Sort,56.4732
+Knapsack,"n=80,W=25",2D DP Table O(nW) space,0.6668
+Knapsack,"n=80,W=25",1D DP Bitmask O(W) space,0.3717
+Knapsack,"n=80,W=50",2D DP Table O(nW) space,0.7408
+Knapsack,"n=80,W=50",1D DP Bitmask O(W) space,0.8293
+Knapsack,"n=80,W=100",2D DP Table O(nW) space,1.0433
+Knapsack,"n=80,W=100",1D DP Bitmask O(W) space,1.7347
+Knapsack,"n=80,W=200",2D DP Table O(nW) space,2.9637
+Knapsack,"n=80,W=200",1D DP Bitmask O(W) space,3.3952
+Knapsack,"n=80,W=400",2D DP Table O(nW) space,6.3488
+Knapsack,"n=80,W=400",1D DP Bitmask O(W) space,7.1021
+Routing,V=10,Dijkstra + NN-TSP,0.304
+Routing,V=25,Dijkstra + NN-TSP,0.5338
+Routing,V=50,Dijkstra + NN-TSP,2.2162
+Routing,V=100,Dijkstra + NN-TSP,11.2875
+Routing,V=150,Dijkstra + NN-TSP,24.6858
